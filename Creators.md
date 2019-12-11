@@ -1,5 +1,5 @@
 ## A little about ourselves
-### Hello my name is Uriel I am currently in a student position at Ariel University, 24 years old and currently in my second ### year of study
+### Hello my name is Uriel I am currently in a student position at Ariel University, 24 years old and currently in my second  year of study
 ### Hello my name is Yair I am currently 24-year-old student at university
 
 ## The form of project writing
