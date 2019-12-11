@@ -11,4 +11,5 @@ The algorithm obtains a string, which includes math marks, and mathematical oper
 1) root - a mathematical operator
 2) Function or complex function
 3) Function or complex function
+
 algorithm creates the function by realizing a monom and a polynomial, is if it detects a string that can be a polynomial or a monom, it turns it into a function if it detects that it is not such a string, it recursively builds the binary tree of the function complex
