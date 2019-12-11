@@ -13,3 +13,13 @@ It is possible to see an example of construction
 
 After insertion, there is an option to draw the function by GUI and see the parameter values.
 It is possible to do any mathematical function on a complex function including a connection with a normal function and including multiplication, by the point and action explained in README
+
+# GUI 
+To draw a function and see it, a new Function_GUI object must be set up
+There are like printing methods when the user can determine the size of the canvas, or a non-framed print which is a regular print by a function that receives nothing, the canvas that will return will show the user the parameter values ​​and update a drawing showing all its function and points on the graph
+
+To create the object you need to produce a text file with functions that you want to draw, then update the file name in the constructor and then initialize the drawing function
+
+## Example of drawing functions
+![גרףףףףףףףףףף](https://user-images.githubusercontent.com/54840897/70615327-d9f72d80-1c14-11ea-9a06-05620697931b.PNG)
+
